@@ -1,0 +1,41 @@
+/* Add your styles here */
+
+body {
+  font-family: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue",
+    Arial;
+  line-height: 1.5;
+  padding: 24px;
+  max-width: 720px;
+  margin: 0 auto;
+  background-color: #f7f7f7;
+}
+
+#main-title {
+  margin-bottom: 24px;
+  text-align: center;
+}
+
+#output {
+  background-color: #fff;
+  padding: 24px;
+  border-radius: 8px;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+section {
+  margin-top: 18px;
+  padding: 12px;
+  border-radius: 6px;
+  background: #fff;
+  box-shadow: 0 1px 2px rgba(0, 0, 0, 0.04);
+}
+
+.note {
+  color: #444;
+  font-style: italic;
+}
+
+.small {
+  font-size: 0.9rem;
+  color: #666;
+}

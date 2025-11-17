@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <link rel="stylesheet" href="styles.css" />
+    <script src="script.js" defer></script>
+  </head>
+  <body>
+    <section id="json-storage-demo">
+      <h2>JSON & localStorage Demo</h2>
+      <p>
+        This section shows: (1) Turning a JavaScript object into JSON
+        (serialization), (2) Parsing JSON back into an object (deserialization),
+        (3) What happens to functions during serialization, and (4) Storing &
+        retrieving JSON from <code>localStorage</code>.
+      </p>
+      <form id="person-form" onsubmit="return false;" class="demo-form">
+        <label>
+          Name:
+          <input id="nameInput" type="text" placeholder="Alice" />
+        </label>
+        <label>
+          Age:
+          <input id="ageInput" type="number" min="0" placeholder="30" />
+        </label>
+        <label>
+          Skills (comma separated):
+          <input id="skillsInput" type="text" placeholder="JS,HTML,CSS" />
+        </label>
+        <div class="buttons">
+          <button id="saveBtn" type="button">Save to localStorage</button>
+          <button id="loadBtn" type="button">Load from localStorage</button>
+          <button id="clearBtn" type="button">Clear stored data</button>
+        </div>
+      </form>
+
+      <div class="output">
+        <h3>Raw JSON stored</h3>
+        <pre id="jsonOutput">(nothing saved yet)</pre>
+        <h3>Parsed Object</h3>
+        <pre id="objectOutput">(nothing loaded yet)</pre>
+      </div>
+
+      <div class="function-serialization">
+        <h3>Function Serialization Example</h3>
+        <p>
+          Functions are <strong>not</strong> included when you call
+          <code>JSON.stringify()</code> on an object. Below we show an object
+          with a method and the JSON result.
+        </p>
+        <pre id="functionExample"></pre>
+      </div>
+    </section>
+  </body>
+</html>
